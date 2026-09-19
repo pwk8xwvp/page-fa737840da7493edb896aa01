@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "07c5e756f0c432dc2b1bfae1",
+  "owner": "pwk8xwvp",
+  "repo": "page-fa737840da7493edb896aa01",
+  "title": "小火箭节点",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "fa737840da7493edb896aa01",
+      "a": "Lambda",
+      "b": "小火箭节点",
+      "entity": "Lambda",
+      "brand": "小火箭节点",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "fa1089a3207a0a808c25e1f5c1b8fcd45c58ae4d04580364566d114ada3ee16b",
+      "content": {
+        "primary_entity": "Lambda",
+        "keyword1": "Lambda",
+        "keyword2": "小火箭节点",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统挑选适配客户端，安装后导入订阅链接即可开始使用。",
+          "AI_CLIENTS_TITLE": "客户端适配选择",
+          "AI_CLOSING_TEXT": "选择适合自己设备数量的套餐，按客户端文档完成订阅配置。",
+          "AI_CLOSING_TITLE": "开始使用 Lambda",
+          "AI_DESCRIPTION": "，作为海外加速器提供基础版、旗舰版与团队版三档订阅，月付分别为 ¥15、¥35、¥85，年付方案为 ¥150、¥350、¥850。流量额度覆盖 100GB 到 1000GB，支持同时在线设备从 3 台到 20 台，并针对流媒体与游戏场景提供 IPLC 专线和 VIP 节点。",
+          "AI_FEATURES_INTRO": "从套餐档位、设备数量和订阅周期三个角度快速了解 Lambda。",
+          "AI_FEATURES_TITLE": "订阅要点",
+          "AI_FEATURE_TEXT_1": "基础版 100GB/3 台设备，旗舰版 300GB/5 台设备，团队版 1000GB/20 台设备。",
+          "AI_FEATURE_TEXT_2": "旗舰版含 IPLC 专线游戏加速优化与全节点原生流媒体解锁，适合多场景使用。",
+          "AI_FEATURE_TEXT_3": "年付方案分别为 ¥150、¥350、¥850，相比月付可降低长期使用成本。",
+          "AI_FEATURE_TITLE_1": "三档套餐可选",
+          "AI_FEATURE_TITLE_2": "流媒体与游戏",
+          "AI_FEATURE_TITLE_3": "月付年付灵活",
+          "AI_GUIDE_INTRO": "三步完成从选套餐到配置订阅的过程。",
+          "AI_GUIDE_TITLE": "配置步骤",
+          "AI_HERO_INTRO": "Lambda 提供海外加速订阅服务，按流量、设备数量和线路类型划分三个档位，支持在常见客户端中导入订阅链接使用，适合个人或小团队按需选择。",
+          "AI_HERO_SUBTITLE": "多设备海外加速订阅",
+          "AI_HIGHLIGHT_1": "三档套餐按需选择",
+          "AI_HIGHLIGHT_2": "支持多设备同时在线",
+          "AI_HIGHLIGHT_3": "月付年付灵活订阅",
+          "AI_PLANS_INTRO": "基础版适合单人或少量设备，旗舰版平衡流量与线路质量，团队版面向多设备高流量场景。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量需求和同时在线设备数量，在基础版、旗舰版和团队版之间做出选择。",
+          "AI_STEP_TEXT_2": "核对手机、电脑或路由器等终端的适配要求，确认系统版本与客户端支持情况。",
+          "AI_STEP_TEXT_3": "按照所用客户端的订阅导入文档添加链接，保存后选择节点连接使用。",
+          "AI_STEP_TITLE_1": "选择服务档位",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "导入订阅配置",
+          "AI_VISUAL_TITLE": "Lambda 海外加速订阅",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "Lambda 支持哪些设备同时使用？",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台设备同时在线。不同套餐的设备数量不同，按常用终端数量选择即可。",
+          "AI_FAQ_QUESTION_2": "流量用完后会怎样？",
+          "AI_FAQ_ANSWER_2": "每档套餐设有每月流量额度，基础版 100GB、旗舰版 300GB、团队版 1000GB。超出后可升级套餐或等待下一计费周期重置。",
+          "AI_FAQ_QUESTION_3": "月付和年付有什么区别？",
+          "AI_FAQ_ANSWER_3": "月付按自然月计费，适合短期或试用；年付一次性支付全年费用，基础版 150 元，旗舰版 350 元，团队版 850 元，折算后更实惠。",
+          "AI_FAQ_QUESTION_4": "订阅如何导入客户端？",
+          "AI_FAQ_ANSWER_4": "根据设备系统选择对应客户端，在客户端内使用订阅链接或配置文件导入。具体步骤参考客户端自带文档，按提示完成即可。",
+          "AI_FAQ_QUESTION_5": "团队版适合什么场景？",
+          "AI_FAQ_ANSWER_5": "团队版面向多设备、高流量场景，提供 20 台设备、1000GB 月流量和 VIP 高带宽节点，适合小型团队或家庭多人共用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "5dfab3b3d9dbdb3682924a34730a5daebf26017605277c06cdf4b1bd3fec1172",
+    "sitemap.xml": "4f96e56ad69d78b237027a76c85e1700bb8254982728b0f6d7a5d4c61ddc71fd",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "a90ed2ff8b665ac5ada7594dfc51a961dbed20a02e4f686587dcdfd640a1a443"
+}
